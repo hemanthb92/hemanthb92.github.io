@@ -1,87 +1,469 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Hemanth B — Lead Data Engineer specializing in distributed data platforms, Apache Spark, PySpark, Hadoop, Azure, Databricks and Snowflake.">
-<title>Hemanth B | Lead Data Engineer</title>
-<style>
-:root{--bg:#08111f;--panel:#101d30;--panel2:#13243a;--text:#eef4ff;--muted:#a9b8cc;--line:rgba(185,205,232,.15);--accent:#67e8d2;--blue:#82aaff;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#173453 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
-.hero{padding:94px 0 78px;display:grid;grid-template-columns:1.5fr .8fr;gap:60px;align-items:center}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:19px;color:#c4d1e2;max-width:690px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 18px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--line)}.primary{background:var(--accent);color:#07151d;border-color:var(--accent)}.secondary:hover{border-color:var(--accent)}
-.profile-card{background:linear-gradient(145deg,rgba(25,49,76,.95),rgba(13,27,44,.96));border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 24px 70px #0005}.monogram{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--blue));color:#07151d;display:grid;place-items:center;font-size:22px;font-weight:900;margin-bottom:22px}.stat{padding:16px 0;border-top:1px solid var(--line)}.stat strong{display:block;font-size:25px}.stat span{color:var(--muted);font-size:13px}
-section{padding:64px 0;border-top:1px solid var(--line)}.section-kicker{color:var(--accent);font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}.section-title{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;margin:8px 0 28px}.intro{max-width:820px;color:#c1cede;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile,.job,.project{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:21px}.tile h3{margin:0 0 8px;font-size:16px}.tile p{margin:0;color:var(--muted);font-size:14px}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 12px;border:1px solid rgba(103,232,210,.22);background:rgba(103,232,210,.07);border-radius:999px;color:#d8f8f2;font-size:13px}
-.timeline{display:grid;gap:15px}.job{display:grid;grid-template-columns:190px 1fr;gap:25px}.job-meta{color:var(--muted);font-size:13px}.job-meta strong{display:block;color:var(--text);font-size:16px}.job h3{margin:0;font-size:19px}.role{color:var(--accent);font-size:14px;font-weight:700;margin:2px 0 12px}.job ul{margin:0;padding-left:19px;color:#c0ccdc}.job li{margin:6px 0}.tagline{color:var(--muted);font-size:14px}
-.impact{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{padding:22px 17px;border-radius:13px;background:var(--panel2);border:1px solid var(--line)}.metric b{font-size:29px;color:var(--accent);display:block;line-height:1.2}.metric span{font-size:13px;color:var(--muted)}
-.education{display:grid;grid-template-columns:1fr 1fr;gap:14px}.edu{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.edu b{display:block}.edu span{color:var(--muted);font-size:14px}
-.contact{background:linear-gradient(130deg,#123047,#102039);border:1px solid var(--line);border-radius:18px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{margin:0 0 5px}.contact p{margin:0;color:var(--muted)}footer{padding:30px 0;color:#7f91a9;font-size:12px}
-@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:30px}.grid{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}.impact{grid-template-columns:1fr 1fr}.education{grid-template-columns:1fr}.contact{display:block}.contact .actions{margin-top:20px}}
-@media(max-width:460px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 30px,var(--max))}.hero h1{font-size:44px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hemanth B — Lead Data Engineer with 12 years of experience in Spark, cloud data platforms, distributed systems and engineering leadership.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23071827'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='26' font-weight='700' fill='%23b7e8df'%3EHB%3C/text%3E%3C/svg%3E">
+  <title>Hemanth B | Lead Data Engineer</title>
+  <style>
+    :root {
+      --ink: #102a43;
+      --ink-deep: #071827;
+      --blue: #1d5a88;
+      --teal: #0e7c7b;
+      --teal-light: #dff3ef;
+      --gold: #c9953d;
+      --paper: #f7f8f5;
+      --white: #ffffff;
+      --text: #34495a;
+      --muted: #687b8c;
+      --line: #dde5e7;
+      --navy-soft: #edf3f4;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--paper);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: auto; }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      height: 72px;
+      background: rgba(247,248,245,.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(16,42,67,.08);
+    }
+    nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+    .brand { color: var(--ink); font-size: 17px; font-weight: 850; letter-spacing: .08em; }
+    .brand i { color: var(--teal); font-style: normal; }
+    .navlinks { display: flex; align-items: center; gap: 28px; font-size: 13px; font-weight: 750; color: var(--muted); }
+    .navlinks a { transition: color .2s ease; }
+    .navlinks a:hover { color: var(--teal); }
+    .navlinks .nav-cta {
+      color: var(--white);
+      background: var(--ink);
+      padding: 9px 15px;
+      border-radius: 4px;
+    }
+
+    .hero {
+      min-height: 620px;
+      display: grid;
+      grid-template-columns: 1.5fr .72fr;
+      align-items: center;
+      gap: 72px;
+      padding: 72px 0 80px;
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 850;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .status::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 0 5px var(--teal-light);
+    }
+    h1 {
+      max-width: 760px;
+      margin: 20px 0 22px;
+      color: var(--ink-deep);
+      font-size: clamp(48px, 6vw, 78px);
+      line-height: 1.02;
+      letter-spacing: -.055em;
+      font-weight: 830;
+    }
+    h1 span { color: var(--teal); }
+    .lede {
+      max-width: 690px;
+      margin: 0;
+      color: #4a5f70;
+      font-size: 19px;
+      line-height: 1.72;
+    }
+    .actions { display: flex; gap: 12px; margin-top: 34px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border: 1px solid var(--ink);
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 800;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn-primary { color: var(--white); background: var(--ink); }
+    .btn-secondary { color: var(--ink); background: transparent; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(7,24,39,.12); }
+    .profile-panel {
+      position: relative;
+      color: var(--white);
+      background: var(--ink-deep);
+      border-radius: 6px;
+      padding: 34px;
+      box-shadow: 22px 22px 0 var(--teal-light);
+    }
+    .profile-panel::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 34px;
+      width: 56px;
+      height: 4px;
+      background: var(--gold);
+    }
+    .monogram {
+      display: grid;
+      place-items: center;
+      width: 64px;
+      height: 64px;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 50%;
+      color: #fff;
+      font-size: 21px;
+      font-weight: 850;
+      letter-spacing: .05em;
+    }
+    .profile-panel .label {
+      color: #91b7b2;
+      font-size: 11px;
+      font-weight: 850;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .snapshot { margin: 9px 0 26px; font-size: 18px; line-height: 1.45; font-weight: 780; }
+    .profile-facts { border-top: 1px solid rgba(255,255,255,.12); }
+    .profile-facts div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+      font-size: 13px;
+    }
+    .profile-facts span { color: #9fb0bd; }
+    .profile-facts strong { color: #fff; text-align: right; }
+
+    section { padding: 88px 0; border-top: 1px solid var(--line); }
+    .section-heading {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 40px;
+      align-items: start;
+      margin-bottom: 42px;
+    }
+    .eyebrow {
+      color: var(--teal);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    .eyebrow::after {
+      content: "";
+      display: block;
+      width: 38px;
+      height: 2px;
+      margin-top: 12px;
+      background: var(--gold);
+    }
+    h2 {
+      max-width: 780px;
+      margin: 0;
+      color: var(--ink-deep);
+      font-size: clamp(34px, 4.2vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -.04em;
+    }
+    .intro {
+      max-width: 860px;
+      margin: 0;
+      color: #4d6273;
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      margin-top: 44px;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+    .metric { min-height: 190px; padding: 28px 24px; border-right: 1px solid var(--line); }
+    .metric:last-child { border-right: 0; }
+    .metric strong {
+      display: block;
+      margin-bottom: 12px;
+      color: var(--teal);
+      font-size: 43px;
+      line-height: 1;
+      letter-spacing: -.04em;
+    }
+    .metric span { color: var(--muted); font-size: 14px; line-height: 1.55; }
+
+    .capability-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .capability {
+      min-height: 210px;
+      padding: 26px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--ink);
+    }
+    .capability-number {
+      display: block;
+      margin-bottom: 24px;
+      color: #9aabb6;
+      font-size: 11px;
+      font-weight: 850;
+      letter-spacing: .12em;
+    }
+    .capability h3 { margin: 0 0 10px; color: var(--ink); font-size: 17px; }
+    .capability p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
+
+    .timeline { display: grid; gap: 12px; }
+    .job {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 38px;
+      padding: 32px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--ink);
+    }
+    .job.featured { border-left-color: var(--teal); background: #fbfdfb; }
+    .job-meta { color: var(--muted); font-size: 13px; }
+    .job-meta strong { display: block; margin-bottom: 3px; color: var(--ink); font-size: 16px; }
+    .job-meta .date { display: block; margin-top: 10px; color: var(--teal); font-weight: 800; }
+    .job h3 { margin: 0; color: var(--ink-deep); font-size: 20px; }
+    .role { margin: 3px 0 14px; color: var(--teal); font-size: 13px; font-weight: 800; }
+    .job ul { margin: 0; padding-left: 18px; color: #526778; }
+    .job li { margin: 5px 0; }
+
+    .foundation-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .foundation {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: 20px;
+      align-items: center;
+      padding: 24px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+    .foundation-year { color: var(--teal); font-size: 22px; font-weight: 850; }
+    .foundation strong { display: block; color: var(--ink); }
+    .foundation span { color: var(--muted); font-size: 14px; }
+
+    .contact-band {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 30px;
+      padding: 44px 48px;
+      color: var(--white);
+      background: var(--ink-deep);
+      border-radius: 6px;
+    }
+    .contact-band .eyebrow { color: #91b7b2; }
+    .contact-band h2 { margin: 8px 0 8px; color: var(--white); font-size: 38px; }
+    .contact-band p { margin: 0; color: #b0bec8; }
+    .contact-band .actions { margin: 0; }
+    .contact-band .btn-primary { color: var(--ink-deep); background: #b7e8df; border-color: #b7e8df; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      padding: 28px 0 38px;
+      color: #80909d;
+      font-size: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 44px; min-height: auto; }
+      .profile-panel { width: min(520px, 100%); }
+      .impact-grid { grid-template-columns: 1fr 1fr; }
+      .metric:nth-child(2) { border-right: 0; }
+      .metric:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .capability-grid { grid-template-columns: 1fr 1fr; }
+      .job { grid-template-columns: 190px 1fr; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 32px, var(--max)); }
+      nav { height: 64px; }
+      .navlinks a:not(.nav-cta) { display: none; }
+      .hero { padding: 54px 0 64px; }
+      h1 { font-size: 48px; }
+      .lede { font-size: 17px; }
+      .actions { flex-wrap: wrap; }
+      .profile-panel { box-shadow: 10px 10px 0 var(--teal-light); }
+      section { padding: 64px 0; }
+      .section-heading { grid-template-columns: 1fr; gap: 20px; }
+      .impact-grid { grid-template-columns: 1fr; }
+      .metric { min-height: 150px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .metric:last-child { border-bottom: 0; }
+      .capability-grid { grid-template-columns: 1fr; }
+      .job { grid-template-columns: 1fr; gap: 18px; padding: 24px; }
+      .foundation-grid { grid-template-columns: 1fr; }
+      .contact-band { grid-template-columns: 1fr; padding: 34px 28px; }
+      .contact-band h2 { font-size: 32px; }
+      footer { display: block; }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-<nav><a class="brand" href="#top">HEMANTH<span>.</span>B</a><div class="navlinks"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
-<header class="hero" id="top">
-<div><div class="eyebrow">Lead Data Engineer · Big Data · Cloud Platforms</div>
-<h1>Building data platforms that turn <em>scale into insight.</em></h1>
-<p class="lead">Data engineering professional with around 12 years of experience designing, developing, optimizing and supporting large-scale distributed data systems. Experienced in leading engineering teams and delivering enterprise data pipelines across Hadoop, Spark, Azure, AWS and Snowflake ecosystems.</p>
-<div class="actions"><a class="btn primary" href="mailto:hemanthc2k10@gmail.com">Get in touch ↗</a><a class="btn secondary" href="#experience">Explore experience ↓</a></div></div>
-<aside class="profile-card"><div class="monogram">HB</div><div class="eyebrow">Professional snapshot</div>
-<div class="stat"><strong>~12 years</strong><span>Data engineering experience, as stated in resume</span></div>
-<div class="stat"><strong>4+ years</strong><span>Lead Data Engineer experience</span></div>
-<div class="stat"><strong>2+ TB/day</strong><span>Spark ETL processing scale cited in resume</span></div>
-<div class="stat"><strong>Multi-cloud</strong><span>Azure · AWS · Databricks · Snowflake</span></div></aside>
-</header>
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#top">HEMANTH<i>.</i>B</a>
+      <div class="navlinks">
+        <a href="#profile">Profile</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-cta" href="mailto:hemanthc2k10@gmail.com">Let’s connect</a>
+      </div>
+    </div>
+  </nav>
 
-<section id="about"><div class="section-kicker">01 / About</div><h2 class="section-title">Engineering reliable data at enterprise scale.</h2>
-<p class="intro">I work across the data engineering lifecycle—from requirements gathering and pipeline architecture to development, performance tuning, production support and delivery leadership. My experience includes structured and semi-structured data, batch and streaming workloads, data lake and warehouse solutions, and cross-team collaboration to deliver dependable data for analytics and reporting.</p>
-</section>
+  <main class="wrap">
+    <header class="hero" id="top">
+      <div>
+        <div class="status">Available for senior data engineering opportunities</div>
+        <h1>Transforming data scale into <span>business value.</span></h1>
+        <p class="lede">Lead Data Engineer with around 12 years of experience designing resilient distributed systems, modern data platforms and high-volume pipelines across cloud, Spark and warehouse ecosystems.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#experience">View executive profile →</a>
+          <a class="btn btn-secondary" href="mailto:hemanthc2k10@gmail.com">Email Hemanth</a>
+        </div>
+      </div>
+      <aside class="profile-panel" aria-label="Professional summary">
+        <div class="monogram">HB</div>
+        <div class="label">Executive snapshot</div>
+        <p class="snapshot">Platform leadership across data, cloud and engineering delivery</p>
+        <div class="profile-facts">
+          <div><span>Experience</span><strong>~12 years</strong></div>
+          <div><span>Leadership</span><strong>4+ years</strong></div>
+          <div><span>Specialism</span><strong>Data platforms</strong></div>
+          <div><span>Cloud</span><strong>Azure · AWS</strong></div>
+        </div>
+      </aside>
+    </header>
 
-<section id="impact"><div class="section-kicker">02 / Selected impact</div><h2 class="section-title">Performance, scale & reliability</h2>
-<div class="impact">
-<div class="metric"><b>45%</b><span>Reduction in Spark job runtime through partitioning and executor tuning</span></div>
-<div class="metric"><b>40%</b><span>Spark performance improvement through shuffle and join optimization</span></div>
-<div class="metric"><b>35%</b><span>Lower data-processing latency after moving legacy SQL workflows to Spark</span></div>
-<div class="metric"><b>99.9%</b><span>ETL pipeline reliability reported after monitoring and error-handling improvements</span></div>
-</div><p class="tagline">Metrics are taken from the supplied resume; individual project attribution and measurement periods were not specified there.</p>
-</section>
+    <section id="profile">
+      <div class="section-heading">
+        <div class="eyebrow">01 / Profile</div>
+        <h2>Reliable platforms. Optimized workloads. Strong delivery leadership.</h2>
+      </div>
+      <p class="intro">I lead the design and delivery of enterprise data solutions—from source integration and pipeline architecture through cloud implementation, performance optimization and production support. My focus is to translate complex business requirements into secure, observable and scalable platforms that engineering teams can operate confidently.</p>
+      <div class="impact-grid" aria-label="Selected resume achievements">
+        <div class="metric"><strong>45%</strong><span>faster Spark execution through partitioning and executor tuning</span></div>
+        <div class="metric"><strong>40%</strong><span>improvement from shuffle and join optimization</span></div>
+        <div class="metric"><strong>35%</strong><span>lower processing latency after Spark migration</span></div>
+        <div class="metric"><strong>99.9%</strong><span>pipeline reliability through monitoring and error handling</span></div>
+      </div>
+    </section>
 
-<section id="expertise"><div class="section-kicker">03 / Technical expertise</div><h2 class="section-title">Tools I build with</h2>
-<div class="grid">
-<div class="tile"><h3>Distributed processing</h3><p>Apache Spark, PySpark, Spark SQL, Scala, MapReduce, Spark Structured Streaming</p></div>
-<div class="tile"><h3>Hadoop ecosystem</h3><p>Hadoop, HDFS, Hive, Pig, Sqoop, Oozie, ZooKeeper, Impala, Cloudera</p></div>
-<div class="tile"><h3>Cloud & data platforms</h3><p>Azure Databricks, ADLS Gen2, Azure Blob Storage, Synapse, Azure SQL, AWS S3, EMR, EC2</p></div>
-<div class="tile"><h3>Warehousing & databases</h3><p>Snowflake, SQL Server, Oracle, MySQL, PostgreSQL, dimensional data modeling</p></div>
-<div class="tile"><h3>Data engineering</h3><p>ETL/ELT, batch and streaming pipelines, incremental loads, data quality, data migration</p></div>
-<div class="tile"><h3>Delivery & operations</h3><p>Linux/Unix shell scripting, Git, Azure DevOps, Informatica PowerCenter, Redwood, NiFi</p></div>
-</div>
-</section>
+    <section id="capabilities">
+      <div class="section-heading">
+        <div class="eyebrow">02 / Capabilities</div>
+        <h2>A hands-on leader across the modern data stack.</h2>
+      </div>
+      <div class="capability-grid">
+        <article class="capability"><span class="capability-number">01 / PLATFORM</span><h3>Distributed Data Engineering</h3><p>Apache Spark, PySpark, Spark SQL, Scala, Structured Streaming, Hadoop and MapReduce.</p></article>
+        <article class="capability"><span class="capability-number">02 / CLOUD</span><h3>Multi-Cloud Architecture</h3><p>Azure Databricks, ADLS Gen2, Synapse, Azure SQL, AWS S3, EMR and EC2.</p></article>
+        <article class="capability"><span class="capability-number">03 / DATA</span><h3>Warehousing & Modeling</h3><p>Snowflake, dimensional modeling, SQL Server, Oracle, PostgreSQL and MySQL.</p></article>
+        <article class="capability"><span class="capability-number">04 / DELIVERY</span><h3>Engineering Leadership</h3><p>Sprint planning, technical reviews, mentoring, production support and cross-functional delivery.</p></article>
+        <article class="capability"><span class="capability-number">05 / PIPELINES</span><h3>Batch & Streaming</h3><p>ETL/ELT, incremental loads, Kafka, data migration, Hive, Sqoop and data quality.</p></article>
+        <article class="capability"><span class="capability-number">06 / OPERATIONS</span><h3>Governance & Reliability</h3><p>Monitoring, observability, error handling, source-to-target validation and operational readiness.</p></article>
+      </div>
+    </section>
 
-<section id="experience"><div class="section-kicker">04 / Career</div><h2 class="section-title">Professional experience</h2>
-<div class="timeline">
-<article class="job"><div class="job-meta"><strong>Applied Materials</strong>Santa Clara, CA<br>Jul 2026 – Present</div><div><h3>R&D Platform Engineer</h3><div class="role">Cloud chargeback · Cost governance · POCs</div><ul><li>Analyze Azure and Databricks chargeback costs across development and QA environments, tracking business-unit consumption against baselines.</li><li>Investigate cost variances and workload drivers with engineering teams; identify optimization opportunities and improve shared-data cost allocation transparency.</li><li>Develop an interactive chargeback dashboard/UI and provide reporting and insights to GIS/DGO leadership.</li><li>Evaluate new initiatives, develop proof-of-concepts and assess technical, architectural and financial feasibility.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>Florida Blue</strong>Jacksonville, FL<br>Apr 2023 – Present</div><div><h3>Lead Data Engineer</h3><div class="role">Healthcare analytics · Spark · Kafka · Snowflake</div><ul><li>Designed scalable batch and real-time PySpark pipelines for large structured and semi-structured healthcare datasets.</li><li>Built Kafka producers, consumers and Spark Structured Streaming integrations for high-volume event ingestion and processing.</li><li>Developed cloud data workflows using AWS S3, EMR and EC2, and warehouse pipelines and dimensional models in Snowflake.</li><li>Led and mentored developers, resolved technical roadblocks, supported production delivery and implemented data-quality and monitoring practices.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>Gyansys</strong>Bangalore<br>Mar 2021 – Jan 2023</div><div><h3>Lead Data Engineer</h3><div class="role">Azure Databricks · Snowflake · Anaplan analytics</div><ul><li>Designed source-to-target data pipelines and migrated data from legacy systems into data lake and Azure platforms.</li><li>Built PySpark, Hive and Azure Data Factory workflows; worked with ADLS Gen2, Synapse, Azure SQL and Snowflake.</li><li>Led development activities, assigned sprint work, reviewed code and supported production applications and deployments.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>Cognizant (CTS)</strong>Chennai<br>Aug 2018 – Feb 2021</div><div><h3>Data Engineer</h3><div class="role">Payments · Azure · Hadoop · Spark</div><ul><li>Built end-to-end ETL pipelines using PySpark and Hadoop components for payment reporting data.</li><li>Supported SQL Server-to-Azure migration, Hive scripting, NiFi data flows, Spark transformations and source-to-target validation.</li><li>Worked with architects and engineers on data governance, testing, deployment and production issue resolution.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>Lineage</strong>San Jose, CA<br>Nov 2017 – Aug 2018</div><div><h3>Data Engineer</h3><div class="role">Data lake · Data modeling · ETL</div><ul><li>Built Spark and Sqoop ingestion pipelines to move data from source systems into a data lake.</li><li>Created Bronze, Silver and Gold layer databases and tables, validated data and supported downstream reporting and APIs.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>NBCUniversal (NBCU)</strong>New York, NY<br>Aug 2016 – Nov 2017</div><div><h3>Big Hadoop Developer</h3><div class="role">Hadoop · Spark · Hive · AWS S3</div><ul><li>Ingested data from 30+ sources and multiple file formats into the Hadoop platform.</li><li>Developed Spark, Hive and Pig processing, UDFs and incremental-load automation; optimized query execution and resource use.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>Equifax</strong>Alpharetta, GA<br>Aug 2015 – Jul 2016</div><div><h3>Hadoop Developer</h3><div class="role">Hadoop · Hive · Sqoop · Talend</div><ul><li>Developed and tested Hadoop ETL processes, managed multi-source data and optimized Hive queries.</li><li>Created shell scripts for data cleansing and supported Spark, Scala and Python-based processing.</li></ul></div></article>
-<article class="job"><div class="job-meta"><strong>TAMI</strong>Bangalore<br>Jun 2013 – Jul 2015</div><div><h3>ETL Tester</h3><div class="role">SQL Server · Hive · Teradata · HPQC</div><ul><li>Analyzed requirements and datasets, created and loaded Hive tables, and wrote HQL and shell scripts for scheduled extracts.</li><li>Prepared and executed test cases, validated business rules and transformations, and tracked defects.</li></ul></div></article>
-</div>
-<p class="tagline">The two roles listed as Present (Applied Materials and Florida Blue) have overlapping dates in the supplied resume. Please confirm whether both should remain displayed this way before publishing.</p>
-</section>
+    <section id="experience">
+      <div class="section-heading">
+        <div class="eyebrow">03 / Experience</div>
+        <h2>Enterprise delivery across healthcare, semiconductor, financial and media domains.</h2>
+      </div>
+      <div class="timeline">
+        <article class="job featured">
+          <div class="job-meta"><strong>Applied Materials</strong>Santa Clara, CA<span class="date">Jul 2026 – Present</span></div>
+          <div><h3>R&amp;D Platform Engineer</h3><div class="role">Cloud chargeback · Cost governance · Technical strategy</div><ul><li>Analyze Azure and Databricks chargeback costs across development and QA environments and align consumption with business-unit baselines.</li><li>Investigate cost variances and workload drivers with engineering teams, turning technical findings into actionable optimization opportunities.</li><li>Develop an interactive chargeback dashboard and provide reporting and insights to GIS/DGO leadership.</li><li>Evaluate new initiatives and proof-of-concepts for technical, architectural and financial feasibility.</li></ul></div>
+        </article>
+        <article class="job featured">
+          <div class="job-meta"><strong>Florida Blue</strong>Jacksonville, FL<span class="date">Apr 2023 – Present</span></div>
+          <div><h3>Lead Data Engineer</h3><div class="role">Healthcare analytics · Spark · Kafka · Snowflake</div><ul><li>Designed scalable batch and real-time PySpark pipelines for large structured and semi-structured healthcare datasets.</li><li>Built Kafka integrations and Spark Structured Streaming workflows for high-volume event ingestion.</li><li>Led and mentored developers, resolved technical roadblocks and established data-quality and monitoring practices.</li><li>Delivered AWS and Snowflake workflows supporting dimensional models and analytics.</li></ul></div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><strong>Gyansys</strong>Bangalore<span class="date">Mar 2021 – Jan 2023</span></div>
+          <div><h3>Lead Data Engineer</h3><div class="role">Azure Databricks · Snowflake · Enterprise migration</div><ul><li>Designed source-to-target pipelines and migrated legacy data into Azure data lake and warehouse platforms.</li><li>Built PySpark and Azure Data Factory workflows across ADLS Gen2, Synapse, Azure SQL and Snowflake.</li><li>Led sprint activities, assigned development work and reviewed code for maintainability and quality.</li></ul></div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><strong>Cognizant (CTS)</strong>Chennai<span class="date">Aug 2018 – Feb 2021</span></div>
+          <div><h3>Data Engineer</h3><div class="role">Payments · Azure · Hadoop · Spark</div><ul><li>Built end-to-end ETL pipelines using PySpark and Hadoop components for payment reporting data.</li><li>Supported SQL Server-to-Azure migration, NiFi flows, Spark transformations and source-to-target validation.</li><li>Partnered with architects and engineers on governance, testing, deployment and issue resolution.</li></ul></div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><strong>Lineage</strong>San Jose, CA<span class="date">Nov 2017 – Aug 2018</span></div>
+          <div><h3>Data Engineer</h3><div class="role">Data lake · Data modeling · Spark</div><ul><li>Built Spark and Sqoop ingestion pipelines into enterprise data lake environments.</li><li>Created Bronze, Silver and Gold tables and supported validation for downstream reporting and APIs.</li></ul></div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><strong>NBCUniversal</strong>New York, NY<span class="date">Aug 2016 – Nov 2017</span></div>
+          <div><h3>Big Hadoop Developer</h3><div class="role">Hadoop · Spark · Hive · AWS</div><ul><li>Ingested data from 30+ sources and multiple file formats into Hadoop.</li><li>Developed Spark, Hive and Pig workloads with incremental automation and query optimization.</li></ul></div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><strong>Equifax</strong>Alpharetta, GA<span class="date">Aug 2015 – Jul 2016</span></div>
+          <div><h3>Hadoop Developer</h3><div class="role">Hadoop · Hive · Sqoop · Talend</div><ul><li>Developed and tested Hadoop ETL processes and optimized Hive queries for multi-source datasets.</li><li>Created shell automation for data cleansing and supported Spark, Scala and Python processing.</li></ul></div>
+        </article>
+        <article class="job">
+          <div class="job-meta"><strong>TAMI</strong>Bangalore<span class="date">Jun 2013 – Jul 2015</span></div>
+          <div><h3>ETL Tester</h3><div class="role">SQL Server · Hive · Teradata</div><ul><li>Analyzed requirements and datasets, created Hive tables and wrote scheduled extraction scripts.</li><li>Prepared test cases, validated transformations and tracked defects across delivery cycles.</li></ul></div>
+        </article>
+      </div>
+    </section>
 
-<section id="education"><div class="section-kicker">05 / Education</div><h2 class="section-title">Academic foundation</h2><div class="education">
-<div class="edu"><b>B.Tech — Computer Science & Engineering</b><span>NBKR Institute of Science and Technology · 2013</span></div>
-<div class="edu"><b>Higher Secondary</b><span>Sri Chaitanya Junior College · 2009</span></div>
-</div></section>
+    <section id="education">
+      <div class="section-heading">
+        <div class="eyebrow">04 / Foundation</div>
+        <h2>Education and professional grounding.</h2>
+      </div>
+      <div class="foundation-grid">
+        <div class="foundation"><div class="foundation-year">2013</div><div><strong>B.Tech — Computer Science &amp; Engineering</strong><span>NBKR Institute of Science and Technology</span></div></div>
+        <div class="foundation"><div class="foundation-year">2009</div><div><strong>Higher Secondary</strong><span>Sri Chaitanya Junior College</span></div></div>
+      </div>
+    </section>
 
-<section id="contact"><div class="contact"><div><div class="section-kicker">Let's connect</div><h2>Have a data challenge to solve?</h2><p>Reach out to discuss data engineering, platform delivery and technical leadership opportunities.</p><p style="margin-top:12px">hemanthc2k10@gmail.com · 201-736-4398</p></div><div class="actions"><a class="btn primary" href="mailto:hemanthc2k10@gmail.com">Email Hemanth ↗</a></div></div></section>
-<footer>© <span id="year">2026</span> Hemanth B · Professional portfolio</footer>
-</div>
-</body></html>
+    <section id="contact">
+      <div class="contact-band">
+        <div><div class="eyebrow">Let’s connect</div><h2>Build the next data capability.</h2><p>Open to senior data engineering and platform leadership opportunities.</p></div>
+        <div class="actions"><a class="btn btn-primary" href="mailto:hemanthc2k10@gmail.com">hemanthc2k10@gmail.com ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© 2026 Hemanth B</span><span>Lead Data Engineer · Platform &amp; Cloud</span></footer>
+</body>
+</html>
