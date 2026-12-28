@@ -206,22 +206,24 @@
 
     .impact-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       margin-top: 44px;
       border: 1px solid var(--line);
       background: var(--white);
     }
-    .metric { min-height: 190px; padding: 28px 24px; border-right: 1px solid var(--line); }
-    .metric:last-child { border-right: 0; }
+    .metric { min-height: 172px; padding: 28px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .metric:nth-child(3n) { border-right: 0; }
+    .metric:nth-last-child(-n+3) { border-bottom: 0; }
     .metric strong {
       display: block;
       margin-bottom: 12px;
       color: var(--teal);
-      font-size: 43px;
+      font-size: clamp(32px, 3.5vw, 43px);
       line-height: 1;
       letter-spacing: -.04em;
     }
     .metric span { color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .impact-note { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 
     .capability-grid {
       display: grid;
@@ -310,8 +312,10 @@
       .hero { grid-template-columns: 1fr; gap: 44px; min-height: auto; }
       .profile-panel { width: min(520px, 100%); }
       .impact-grid { grid-template-columns: 1fr 1fr; }
-      .metric:nth-child(2) { border-right: 0; }
-      .metric:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .metric:nth-child(3n) { border-right: 1px solid var(--line); }
+      .metric:nth-child(2n) { border-right: 0; }
+      .metric:nth-last-child(-n+3) { border-bottom: 1px solid var(--line); }
+      .metric:nth-last-child(-n+2) { border-bottom: 0; }
       .capability-grid { grid-template-columns: 1fr 1fr; }
       .job { grid-template-columns: 190px 1fr; }
     }
@@ -327,7 +331,7 @@
       section { padding: 64px 0; }
       .section-heading { grid-template-columns: 1fr; gap: 20px; }
       .impact-grid { grid-template-columns: 1fr; }
-      .metric { min-height: 150px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .metric, .metric:nth-child(2n), .metric:nth-child(3n), .metric:nth-last-child(-n+2), .metric:nth-last-child(-n+3) { min-height: 140px; border-right: 0; border-bottom: 1px solid var(--line); }
       .metric:last-child { border-bottom: 0; }
       .capability-grid { grid-template-columns: 1fr; }
       .job { grid-template-columns: 1fr; gap: 18px; padding: 24px; }
@@ -346,6 +350,7 @@
         <a href="#profile">Profile</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#experience">Experience</a>
+        <a href="https://www.linkedin.com/in/hemanth-b-a004a3a3/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <a class="nav-cta" href="mailto:hemanthc2k10@gmail.com">Let’s connect</a>
       </div>
     </div>
@@ -386,7 +391,10 @@
         <div class="metric"><strong>40%</strong><span>improvement from shuffle and join optimization</span></div>
         <div class="metric"><strong>35%</strong><span>lower processing latency after Spark migration</span></div>
         <div class="metric"><strong>99.9%</strong><span>pipeline reliability through monitoring and error handling</span></div>
+        <div class="metric"><strong>2+ TB/day</strong><span>of data processed by optimized Spark ETL pipelines</span></div>
+        <div class="metric"><strong>50%</strong><span>higher ETL efficiency through incremental processing frameworks</span></div>
       </div>
+      <p class="impact-note">Additional resume-reported outcome: 30% improvement in cluster resource utilization through executor tuning, dynamic allocation and caching. Metrics are drawn from work across projects and are not attributed to one engagement.</p>
     </section>
 
     <section id="capabilities">
@@ -459,7 +467,7 @@
     <section id="contact">
       <div class="contact-band">
         <div><div class="eyebrow">Let’s connect</div><h2>Build the next data capability.</h2><p>Open to senior data engineering and platform leadership opportunities.</p></div>
-        <div class="actions"><a class="btn btn-primary" href="mailto:hemanthc2k10@gmail.com">hemanthc2k10@gmail.com ↗</a></div>
+        <div class="actions"><a class="btn btn-primary" href="mailto:hemanthc2k10@gmail.com">Email ↗</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/hemanth-b-a004a3a3/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
       </div>
     </section>
   </main>
