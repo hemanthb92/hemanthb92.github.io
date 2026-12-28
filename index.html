@@ -132,18 +132,15 @@
       height: 4px;
       background: var(--gold);
     }
-    .monogram {
-      display: grid;
-      place-items: center;
-      width: 64px;
-      height: 64px;
+    .profile-photo {
+      display: block;
+      width: 112px;
+      height: 112px;
       margin-bottom: 30px;
-      border: 1px solid rgba(255,255,255,.22);
       border-radius: 50%;
-      color: #fff;
-      font-size: 21px;
-      font-weight: 850;
-      letter-spacing: .05em;
+      border: 3px solid rgba(255,255,255,.24);
+      object-fit: cover;
+      object-position: center 34%;
     }
     .profile-panel .label {
       color: #91b7b2;
@@ -261,6 +258,7 @@
     .job.featured { border-left-color: var(--teal); background: #fbfdfb; }
     .job-meta { color: var(--muted); font-size: 13px; }
     .job-meta strong { display: block; margin-bottom: 3px; color: var(--ink); font-size: 16px; }
+    .job-meta .location { display: block; color: var(--text); font-size: 15px; font-weight: 650; line-height: 1.4; }
     .job-meta .date {
       display: inline-block;
       margin-top: 10px;
@@ -378,7 +376,7 @@
         </div>
       </div>
       <aside class="profile-panel" aria-label="Professional summary">
-        <div class="monogram">HB</div>
+        <img class="profile-photo" src="assets/hemanth-profile.png" alt="Portrait of Hemanth B">
         <div class="label">Executive snapshot</div>
         <p class="snapshot">Platform leadership across data, cloud and engineering delivery</p>
         <div class="profile-facts">
@@ -429,35 +427,35 @@
       </div>
       <div class="timeline">
         <article class="job featured">
-          <div class="job-meta"><strong>Applied Materials</strong>Santa Clara, CA<span class="date">Jul 2026 – Present</span></div>
+          <div class="job-meta"><strong>Applied Materials</strong><span class="location">Santa Clara, CA</span><span class="date">Jul 2026 – Present</span></div>
           <div><h3>R&amp;D Platform Engineer</h3><div class="role">Cloud cost governance · Executive visibility · Enterprise CI/CD</div><ul><li>Establish clear Azure and Databricks cost visibility across Dev, RIT and QA, attributing consumption to business units, teams, developers, workloads and environments.</li><li>Compare usage with baselines and quarterly trends; partner with GIS leads and developers to investigate variances and identify practical optimization opportunities.</li><li>Created a Claude-assisted interactive chargeback application that brings usage and cost reporting into a shared view for engineering and leadership stakeholders.</li><li>Building an enterprise Jenkins CI/CD pipeline that starts on pull-request webhooks and brings code review checks, Pylint and SQLFluff validation into the standard development workflow.</li><li>Extending the pipeline to generate AI-assisted test cases and run them through the QA data-quality pipeline, connecting code changes to downstream data validation.</li><li>Assess other proposed initiatives and POCs for technical, architectural and financial feasibility.</li></ul></div>
         </article>
         <article class="job featured">
-          <div class="job-meta"><strong>Florida Blue</strong>Jacksonville, FL<span class="date">Apr 2023 – Present</span></div>
+          <div class="job-meta"><strong>Florida Blue</strong><span class="location">Jacksonville, FL</span><span class="date">Apr 2023 – Jun 2026</span></div>
           <div><h3>Lead Data Engineer</h3><div class="role">Healthcare cost and outcomes analytics · Spark · Kafka · Snowflake</div><ul><li>Build the data foundation for Clinical Account Consulting analytics, turning complex healthcare data into inputs for employer-group cost, quality and population-health decisions.</li><li>Deliver scalable batch and streaming pipelines with PySpark, Kafka and Spark Structured Streaming for downstream analytics and client reporting.</li><li>Develop AWS and Snowflake ingestion and dimensional models that support tailored reports and interactive performance dashboards.</li><li>Lead and mentor engineers, clear delivery roadblocks, and strengthen data quality, monitoring and production readiness across the team.</li></ul></div>
         </article>
         <article class="job">
-          <div class="job-meta"><strong>Gyansys</strong>Bangalore<span class="date">Mar 2021 – Jan 2023</span></div>
+          <div class="job-meta"><strong>Gyansys</strong><span class="location">Bangalore</span><span class="date">Mar 2021 – Jan 2023</span></div>
           <div><h3>Lead Data Engineer</h3><div class="role">WWOPS logistics analytics · Azure Databricks · Snowflake</div><ul><li>Supported the Anaplan analytics program by moving SAP legacy data into a curated lakehouse foundation for logistics metrics, reporting and dashboards.</li><li>Designed source-to-target pipelines and PySpark/ADF workflows across ADLS Gen2, Synapse, Azure SQL and Snowflake.</li><li>Led sprint planning and task allocation, reviewed code and mentored developers to keep delivery aligned with business priorities.</li></ul></div>
         </article>
         <article class="job">
-          <div class="job-meta"><strong>Cognizant (CTS)</strong>Chennai<span class="date">Aug 2018 – Feb 2021</span></div>
+          <div class="job-meta"><strong>Cognizant (CTS)</strong><span class="location">Chennai</span><span class="date">Aug 2018 – Feb 2021</span></div>
           <div><h3>Data Engineer</h3><div class="role">PayPal transaction reporting · Azure · Hadoop · Spark</div><ul><li>Delivered end-to-end PySpark/Hadoop data pipelines to transform monthly branded and unbranded payment transactions into reporting datasets.</li><li>Supported SQL Server-to-Azure migration and built NiFi, Hive and Spark flows with source-to-target validation for dependable reporting.</li><li>Worked with architects and business partners on governance, testing and production readiness; shared generated reports with Finance stakeholders.</li></ul></div>
         </article>
         <article class="job">
-          <div class="job-meta"><strong>Lineage</strong>San Jose, CA<span class="date">Nov 2017 – Aug 2018</span></div>
+          <div class="job-meta"><strong>Lineage</strong><span class="location">San Jose, CA</span><span class="date">Nov 2017 – Aug 2018</span></div>
           <div><h3>Data Engineer</h3><div class="role">Logistics data lake · Analytics · APIs</div><ul><li>Helped move warehouse data toward a lake architecture with Spark and Sqoop ingestion from multiple source systems.</li><li>Structured data into Bronze, Silver and Gold layers and validated curated assets for reporting, analytics and internal/external APIs.</li><li>Partnered with downstream teams on data correctness and supported the quality and completeness of shared data assets.</li></ul></div>
         </article>
         <article class="job">
-          <div class="job-meta"><strong>NBCUniversal</strong>New York, NY<span class="date">Aug 2016 – Nov 2017</span></div>
+          <div class="job-meta"><strong>NBCUniversal</strong><span class="location">New York, NY</span><span class="date">Aug 2016 – Nov 2017</span></div>
           <div><h3>Big Hadoop Developer</h3><div class="role">Shared analytics platform · Hadoop · Spark · AWS</div><ul><li>Onboarded data from 30+ sources and 10+ file types to a shared Hadoop platform used by multiple business lines for analytics and reporting.</li><li>Built Spark, Hive and Pig processing, incremental-load automation and UDFs to make varied source data usable for downstream analysis.</li><li>Optimized query execution and resource use to support reliable platform delivery.</li></ul></div>
         </article>
         <article class="job">
-          <div class="job-meta"><strong>Equifax</strong>Alpharetta, GA<span class="date">Aug 2015 – Jul 2016</span></div>
+          <div class="job-meta"><strong>Equifax</strong><span class="location">Alpharetta, GA</span><span class="date">Aug 2015 – Jul 2016</span></div>
           <div><h3>Hadoop Developer</h3><div class="role">Enterprise data integration · Hadoop · Hive · Sqoop</div><ul><li>Developed and tested Hadoop ETL for data from disparate warehouse sources, supporting improved consistency across customer and product reporting.</li><li>Managed multi-source data, optimized Hive queries and created cleansing automation to prepare datasets for analysis.</li><li>Contributed technical mappings and design documentation to support implementation and environment readiness.</li></ul></div>
         </article>
         <article class="job">
-          <div class="job-meta"><strong>TAMI</strong>Bangalore<span class="date">Jun 2013 – Jul 2015</span></div>
+          <div class="job-meta"><strong>TAMI</strong><span class="location">Bangalore</span><span class="date">Jun 2013 – Jul 2015</span></div>
           <div><h3>ETL Tester</h3><div class="role">Business intelligence quality · SQL Server · Hive · Teradata</div><ul><li>Validated business rules and ETL transformations underlying data warehouse reports for business units.</li><li>Built Hive tables and scheduled extraction scripts, and verified outputs against source data and requirements.</li><li>Managed test execution and defect reporting to help protect the accuracy of downstream reporting.</li></ul></div>
         </article>
       </div>
