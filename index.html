@@ -46,14 +46,42 @@
     nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; }
     .brand { color: var(--ink); font-size: 17px; font-weight: 850; letter-spacing: .08em; }
     .brand i { color: var(--teal); font-style: normal; }
-    .navlinks { display: flex; align-items: center; gap: 28px; font-size: 13px; font-weight: 750; color: var(--muted); }
-    .navlinks a { transition: color .2s ease; }
-    .navlinks a:hover { color: var(--teal); }
+    .navlinks {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--muted);
+    }
+    .navlinks a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0 15px;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 780;
+      transition: color .2s ease, background .2s ease, transform .2s ease;
+    }
+    .navlinks a:hover {
+      color: var(--teal);
+      background: #eaf3f2;
+      transform: translateY(-1px);
+    }
+    .navlinks a:nth-child(4) { color: var(--blue); }
     .navlinks .nav-cta {
       color: var(--white);
       background: var(--ink);
-      padding: 9px 15px;
+      min-height: 44px;
+      margin-left: 5px;
+      padding: 0 18px;
       border-radius: 4px;
+      font-size: 14px;
+      box-shadow: 0 3px 10px rgba(16,42,67,.12);
+    }
+    .navlinks .nav-cta:hover {
+      color: var(--white);
+      background: var(--teal);
+      box-shadow: 0 6px 16px rgba(14,124,123,.2);
     }
 
     .hero {
